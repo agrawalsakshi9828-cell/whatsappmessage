@@ -1,0 +1,21 @@
+import pywhatkit
+import random
+import time
+import pyautogui
+
+wishes = ["Happiest birthday 🎂", "Have a great day! 🎉"]
+number = "+91XXXXXXXXXX"
+length_of_total_messages = 5
+
+for i in range(length_of_total_messages):
+    message = random.choice(wishes)
+
+
+    pywhatkit.sendwhatmsg_instantly(number, message, wait_time=20, tab_close=False)
+
+    time.sleep(5)
+    pyautogui.press('enter')
+
+    print(f"Message {i + 1} sent!")
+
+    time.sleep(5)
